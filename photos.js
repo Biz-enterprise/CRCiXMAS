@@ -1,0 +1,62 @@
+/* ============ PHOTO CONFIGURATION ============
+ To replace a photo: put the new file in assets/images/..., then edit src, w, h and caption.
+ Thumbnails live in assets/images/thumbs/ with the SAME file name (about 640px).
+ cat: gathering | voices | create | smiles | awards | together
+ Delete a line to remove a photo from the whole site. No names of children here, please. */
+window.CRCI_PHOTOS = [
+  {"id": "1625111", "src": "assets/images/hangouts/1625111.webp", "w": 1500, "h": 1125, "cat": "gathering", "caption": "A circle of friends under the big tree"},
+  {"id": "1625112", "src": "assets/images/hangouts/1625112.webp", "w": 1125, "h": 1500, "cat": "gathering", "caption": "Around the wooden table"},
+  {"id": "1625114", "src": "assets/images/events/1625114.webp", "w": 1125, "h": 1500, "cat": "voices", "caption": "Taking the microphone"},
+  {"id": "1625115", "src": "assets/images/hangouts/1625115.webp", "w": 1125, "h": 1500, "cat": "gathering", "caption": "Everyone settled in the shade"},
+  {"id": "1625117", "src": "assets/images/events/1625117.webp", "w": 844, "h": 1500, "cat": "voices", "caption": "Red hat, big energy"},
+  {"id": "1625118", "src": "assets/images/events/1625118.webp", "w": 844, "h": 1500, "cat": "voices", "caption": "All eyes on the speaker"},
+  {"id": "1625119", "src": "assets/images/events/1625119.webp", "w": 844, "h": 1500, "cat": "voices", "caption": "Sharing the mic"},
+  {"id": "1625120", "src": "assets/images/memories/1625120.webp", "w": 844, "h": 1500, "cat": "smiles", "caption": "Four on a bench"},
+  {"id": "1625121", "src": "assets/images/memories/1625121.webp", "w": 844, "h": 1500, "cat": "smiles", "caption": "Waiting, watching, smiling"},
+  {"id": "1625122", "src": "assets/images/memories/1625122.webp", "w": 844, "h": 1500, "cat": "smiles", "caption": "A moment between activities"},
+  {"id": "1625123", "src": "assets/images/memories/1625123.webp", "w": 844, "h": 1500, "cat": "smiles", "caption": "Good conversation at the table"},
+  {"id": "1625124", "src": "assets/images/memories/1625124.webp", "w": 844, "h": 1500, "cat": "smiles", "caption": "Catching up"},
+  {"id": "1625125", "src": "assets/images/hangouts/1625125.webp", "w": 844, "h": 1500, "cat": "gathering", "caption": "Listening in"},
+  {"id": "1625340", "src": "assets/images/hangouts/1625340.webp", "w": 1500, "h": 1125, "cat": "gathering", "caption": "CRCi colours in the circle"},
+  {"id": "1625342", "src": "assets/images/hangouts/1625342.webp", "w": 1500, "h": 1125, "cat": "gathering", "caption": "A lively afternoon"},
+  {"id": "1625368", "src": "assets/images/events/1625368.webp", "w": 1125, "h": 1500, "cat": "voices", "caption": "A word to the gathering"},
+  {"id": "1625371", "src": "assets/images/events/1625371.webp", "w": 844, "h": 1500, "cat": "voices", "caption": "Speaking from the heart"},
+  {"id": "1625376", "src": "assets/images/events/1625376.webp", "w": 720, "h": 1280, "cat": "voices", "caption": "Setting the stage"},
+  {"id": "1625391", "src": "assets/images/events/1625391.webp", "w": 1125, "h": 1500, "cat": "voices", "caption": "A confident voice"},
+  {"id": "1625392", "src": "assets/images/events/1625392.webp", "w": 1125, "h": 1500, "cat": "voices", "caption": "Holding the room"},
+  {"id": "1625393", "src": "assets/images/hangouts/1625393.webp", "w": 1125, "h": 1500, "cat": "gathering", "caption": "The circle from another side"},
+  {"id": "1625394", "src": "assets/images/hangouts/1625394.webp", "w": 1125, "h": 1500, "cat": "gathering", "caption": "Balloons, banner and company"},
+  {"id": "1626095", "src": "assets/images/hangouts/1626095.webp", "w": 1125, "h": 1500, "cat": "gathering", "caption": "Addressing the family"},
+  {"id": "1626096", "src": "assets/images/students/1626096.webp", "w": 1125, "h": 1500, "cat": "create", "caption": "Ideas taking shape"},
+  {"id": "1626097", "src": "assets/images/students/1626097.webp", "w": 1500, "h": 1125, "cat": "create", "caption": "Creativity, seen from above"},
+  {"id": "1626116", "src": "assets/images/students/1626116.webp", "w": 1500, "h": 1125, "cat": "create", "caption": "Heads together"},
+  {"id": "1626117", "src": "assets/images/students/1626117.webp", "w": 1500, "h": 1125, "cat": "create", "caption": "Deep concentration"},
+  {"id": "1626118", "src": "assets/images/students/1626118.webp", "w": 1500, "h": 1125, "cat": "create", "caption": "Notes of every colour"},
+  {"id": "1626119", "src": "assets/images/students/1626119.webp", "w": 1500, "h": 1125, "cat": "create", "caption": "Festive hats, focused minds"},
+  {"id": "1626120", "src": "assets/images/students/1626120.webp", "w": 1500, "h": 1125, "cat": "create", "caption": "Many hands, one table"},
+  {"id": "1626121", "src": "assets/images/students/1626121.webp", "w": 1500, "h": 1125, "cat": "create", "caption": "Working it out together"},
+  {"id": "1626122", "src": "assets/images/students/1626122.webp", "w": 1500, "h": 1125, "cat": "create", "caption": "Building the big picture"},
+  {"id": "1626123", "src": "assets/images/students/1626123.webp", "w": 1500, "h": 1125, "cat": "create", "caption": "Sorting, sticking, thinking"},
+  {"id": "1626124", "src": "assets/images/students/1626124.webp", "w": 1500, "h": 1125, "cat": "create", "caption": "A full and busy table"},
+  {"id": "1626125", "src": "assets/images/students/1626125.webp", "w": 1500, "h": 1125, "cat": "create", "caption": "Teamwork in progress"},
+  {"id": "1626126", "src": "assets/images/students/1626126.webp", "w": 1500, "h": 1125, "cat": "create", "caption": "Planning the next idea"},
+  {"id": "1626127", "src": "assets/images/events/1626127.webp", "w": 1125, "h": 1500, "cat": "awards", "caption": "A moment of recognition"},
+  {"id": "1626129", "src": "assets/images/events/1626129.webp", "w": 1500, "h": 1125, "cat": "awards", "caption": "Presenting an award"},
+  {"id": "1626131", "src": "assets/images/events/1626131.webp", "w": 1500, "h": 1125, "cat": "awards", "caption": "Honoured together"},
+  {"id": "1626133", "src": "assets/images/events/1626133.webp", "w": 1500, "h": 1125, "cat": "awards", "caption": "Proud smiles"},
+  {"id": "dsc-8549", "src": "assets/images/hero/dsc-8549.webp", "w": 1500, "h": 998, "cat": "together", "caption": "The whole family on the field"},
+  {"id": "dsc-8561", "src": "assets/images/hero/dsc-8561.webp", "w": 1500, "h": 998, "cat": "together", "caption": "Peace signs and CRCi shirts"},
+  {"id": "dsc-8567", "src": "assets/images/hero/dsc-8567.webp", "w": 1500, "h": 998, "cat": "together", "caption": "Together in front of the banner"},
+  {"id": "dsc-8572", "src": "assets/images/hero/dsc-8572.webp", "w": 1500, "h": 998, "cat": "together", "caption": "Showing off what we made"},
+  {"id": "dsc-8577", "src": "assets/images/events/dsc-8577.webp", "w": 998, "h": 1500, "cat": "awards", "caption": "Award winners"},
+  {"id": "dsc-8582", "src": "assets/images/events/dsc-8582.webp", "w": 998, "h": 1500, "cat": "awards", "caption": "Four awards, four proud faces"},
+  {"id": "dsc-8586", "src": "assets/images/events/dsc-8586.webp", "w": 998, "h": 1500, "cat": "awards", "caption": "A pair of awards"},
+];
+/* Which photos appear where (use the id of a photo above) */
+window.CRCI_SLOTS = {
+  students: ["1626116","1626119","1626123","1626117","1626120","1626124","1626121","1626125","1626118","1626122","1626126","1626096","1626097"],
+  story:    ["1626116","1626119","1626123"],
+  faces:    ["1625118","1625371","1625392","1625368","1625117","1626095","1626127","dsc-8582","dsc-8577","dsc-8586","1626129"],
+  smiles:   ["dsc-8561","1625119","1625120","1625117","1625123","dsc-8572"],
+  daily:    ["dsc-8549","dsc-8567","1626119","dsc-8561","1625340","1626131","1626117","1625111"]
+};
